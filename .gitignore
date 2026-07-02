@@ -1,0 +1,24 @@
+# Graphify cache
+graphify-out/
+
+# Build and IDE
+target/
+.idea/
+.vscode/
+*.class
+*.jar
+*.war
+
+# Maven
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+
+# Gradle
+.gradle/
+build/
+
+# System
+.DS_Store
+Thumbs.db
+*.log
